@@ -3,6 +3,7 @@ import AppLayout from './layouts/AppLayout.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import Bookshelf from './pages/Bookshelf.jsx'
 import BookNotes from './pages/BookNotes.jsx'
+import GroupDiscussion from './pages/GroupDiscussion.jsx'
 import './App.css'
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
           <Route index element={<Dashboard />} />
           <Route path="/books" element={<Bookshelf />} />
           <Route path="/notes" element={<BookNotes />} />
+          <Route path="/discussion" element={<GroupDiscussion />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
