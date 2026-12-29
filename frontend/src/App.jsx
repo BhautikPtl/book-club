@@ -4,6 +4,7 @@ import Dashboard from './pages/Dashboard.jsx'
 import Bookshelf from './pages/Bookshelf.jsx'
 import BookNotes from './pages/BookNotes.jsx'
 import GroupDiscussion from './pages/GroupDiscussion.jsx'
+import AddBook from './pages/AddBook.jsx'
 import './App.css'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
           <Route path="/books" element={<Bookshelf />} />
           <Route path="/notes" element={<BookNotes />} />
           <Route path="/discussion" element={<GroupDiscussion />} />
+          <Route path="/books/new" element={<AddBook />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
