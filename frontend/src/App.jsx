@@ -10,6 +10,7 @@ import ReadingProgress from './pages/ReadingProgress.jsx'
 import Reminders from './pages/Reminders.jsx'
 import Notifications from './pages/Notifications.jsx'
 import WeeklyReport from './pages/WeeklyReport.jsx'
+import ProfileSettings from './pages/ProfileSettings.jsx'
 import './App.css'
 
 function App() {
@@ -27,6 +28,7 @@ function App() {
           <Route path="/reminders" element={<Reminders />} />
           <Route path="/notifications" element={<Notifications />} />
           <Route path="/report" element={<WeeklyReport />} />
+          <Route path="/settings" element={<ProfileSettings />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
