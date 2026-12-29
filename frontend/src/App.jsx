@@ -8,6 +8,7 @@ import AddBook from './pages/AddBook.jsx'
 import ReadingClubs from './pages/ReadingClubs.jsx'
 import ReadingProgress from './pages/ReadingProgress.jsx'
 import Reminders from './pages/Reminders.jsx'
+import Notifications from './pages/Notifications.jsx'
 import './App.css'
 
 function App() {
@@ -23,6 +24,7 @@ function App() {
           <Route path="/clubs" element={<ReadingClubs />} />
           <Route path="/progress" element={<ReadingProgress />} />
           <Route path="/reminders" element={<Reminders />} />
+          <Route path="/notifications" element={<Notifications />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

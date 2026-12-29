@@ -3880,6 +3880,224 @@
   }
 }
 
+.notification-settings {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #e8e5f0;
+  border-radius: 6px;
+  color: #77738b;
+  background: #fff;
+  cursor: pointer;
+}
+.notification-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.notification-tabs {
+  display: flex;
+  gap: 5px;
+}
+.notification-tabs button {
+  display: inline-flex;
+  min-height: 32px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #858197;
+  background: transparent;
+  font-size: 9px;
+  cursor: pointer;
+}
+.notification-tabs button.active {
+  border-color: #e9e5f7;
+  color: #5e4ba9;
+  background: #f4f1fc;
+  font-weight: 700;
+}
+.notification-tabs button span {
+  color: #9995a9;
+  font-size: 8px;
+}
+.notification-tabs button.active span {
+  color: #6a58b5;
+}
+.mark-all-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 0;
+  color: #7460c7;
+  background: transparent;
+  font-size: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.mark-all-read:disabled {
+  color: #b4b1bd;
+  cursor: default;
+}
+
+.notification-groups {
+  display: grid;
+  gap: 10px;
+}
+.notification-group {
+  overflow: hidden;
+  border: 1px solid #eeedf4;
+  border-radius: 8px;
+  background: #fff;
+}
+.notification-date-heading {
+  display: flex;
+  min-height: 37px;
+  align-items: center;
+  gap: 7px;
+  padding: 0 14px;
+  border-bottom: 1px solid #f0eef5;
+  background: #fcfbfe;
+}
+.notification-date-heading h2 {
+  margin: 0;
+  color: #6b6780;
+  font-family: Manrope, sans-serif;
+  font-size: 9px;
+}
+.notification-date-heading span {
+  color: #8d78d4;
+  font-size: 8px;
+}
+
+.notification-item {
+  display: flex;
+  width: 100%;
+  min-height: 73px;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 14px;
+  border: 0;
+  border-bottom: 1px solid #f1eff5;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+  transition: background 140ms ease;
+}
+
+.notification-item:last-child {
+  border-bottom: 0;
+}
+.notification-item:hover {
+  background: #fcfbfe;
+}
+.notification-item.unread {
+  background: #fbfaff;
+}
+.notification-item.unread:hover {
+  background: #f6f3fd;
+}
+.notification-item-icon {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 10px;
+}
+.notify-initials {
+  font-size: 8px;
+  font-weight: 700;
+}
+.notify-discussion {
+  color: #a25e72;
+  background: #f7e9ed;
+}
+.notify-club {
+  color: #6a58b4;
+  background: #efecfa;
+}
+.notify-milestone {
+  color: #5e9473;
+  background: #e9f4ec;
+}
+.notify-book {
+  color: #6484a1;
+  background: #e8f0f5;
+}
+.notify-reminder {
+  color: #af8050;
+  background: #f7f0e2;
+}
+.notification-copy {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 4px;
+}
+.notification-copy strong {
+  color: #47425b;
+  font-size: 9px;
+  font-weight: 700;
+}
+.notification-copy > span {
+  overflow: hidden;
+  color: #89869b;
+  font-size: 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.notification-copy small {
+  color: #a3a0af;
+  font-size: 7px;
+}
+.unread-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #8c75db;
+}
+.notification-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 15px;
+  color: #aaa7b5;
+  font-size: 8px;
+}
+.notification-footer svg {
+  color: #83b395;
+}
+
+@media (max-width: 560px) {
+  .notification-item {
+    gap: 8px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  .notification-item-icon {
+    width: 32px;
+    height: 32px;
+  }
+  .notification-copy > span {
+    white-space: normal;
+    line-height: 1.4;
+  }
+  .notification-toolbar {
+    align-items: flex-start;
+  }
+  .mark-all-read {
+    padding-right: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
