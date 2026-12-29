@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BookOpen, Check, ChevronDown, ChevronRight, Clock3, Hash, MessageCircle, MoreHorizontal, Paperclip, Pin, Send, Smile, UsersRound } from 'lucide-react'
+import { BookOpen, Check, ChevronDown, ChevronRight, Clock3, Hash, MoreHorizontal, Paperclip, Pin, Send, Smile, UsersRound } from 'lucide-react'
 
 const startingMessages = [
     { id: 1, initials: 'JS', name: 'Jamie Silva', time: '10:14 AM', color: 'avatar-rose', text: 'Just finished chapter 8 and I have so many thoughts. The way Nora keeps finding small reasons to stay in each life feels so honest.' },

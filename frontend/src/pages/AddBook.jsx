@@ -12,15 +12,9 @@ function AddBook() {
     const [coverUrl, setCoverUrl] = useState('')
     const [saved, setSaved] = useState(false)
 
-    useEffect(() => {
-        if (!cover) {
-            setCoverUrl('')
-            return undefined
-        }
-        const url = URL.createObjectURL(cover)
-        setCoverUrl(url)
-        return () => URL.revokeObjectURL(url)
-    }, [cover])
+    useEffect(() => () => {
+        if (coverUrl) URL.revokeObjectURL(coverUrl)
+    }, [coverUrl])
 
     function submitBook(event) {
         event.preventDefault()
@@ -28,7 +22,9 @@ function AddBook() {
     }
 
     function updateFile(event, setter) {
-        setter(event.target.files?.[0] ?? null)
+        const file = event.target.files?.[0] ?? null
+        setter(file)
+        if (setter === setCover) setCoverUrl(file ? URL.createObjectURL(file) : '')
         setSaved(false)
     }
 

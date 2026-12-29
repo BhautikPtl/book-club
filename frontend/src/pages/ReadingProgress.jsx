@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowDownRight, ArrowUpRight, BookOpen, CalendarDays, Check, ChevronDown, Clock3, Flame, Goal, TrendingUp } from 'lucide-react'
+import { ArrowUpRight, BookOpen, CalendarDays, Check, ChevronDown, Clock3, Flame, Goal, TrendingUp } from 'lucide-react'
 
 const periods = {
     'This week': { total: '4h 25m', delta: '+12%', days: [34, 52, 41, 72, 48, 89, 62], labels: ['M', 'T', 'W', 'T', 'F', 'S', 'S'] },
