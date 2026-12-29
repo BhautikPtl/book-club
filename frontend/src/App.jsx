@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import AppLayout from './layouts/AppLayout.jsx'
 import Dashboard from './pages/Dashboard.jsx'
 import Bookshelf from './pages/Bookshelf.jsx'
+import BookNotes from './pages/BookNotes.jsx'
 import './App.css'
 
 function App() {
@@ -11,6 +12,7 @@ function App() {
         <Route element={<AppLayout />}>
           <Route index element={<Dashboard />} />
           <Route path="/books" element={<Bookshelf />} />
+          <Route path="/notes" element={<BookNotes />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
