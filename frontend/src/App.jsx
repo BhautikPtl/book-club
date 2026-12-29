@@ -13,6 +13,7 @@ import WeeklyReport from './pages/WeeklyReport.jsx'
 import ProfileSettings from './pages/ProfileSettings.jsx'
 import UploadProfilePicture from './pages/UploadProfilePicture.jsx'
 import LoginPage from './pages/LoginPage.jsx'
+import RegistrationPage from './pages/RegistrationPage.jsx'
 import './App.css'
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/login" element={<LoginPage />} />
+        <Route path="/register" element={<RegistrationPage />} />
         <Route element={<AppLayout />}>
           <Route index element={<Dashboard />} />
           <Route path="/books" element={<Bookshelf />} />

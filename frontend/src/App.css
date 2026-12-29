@@ -5437,6 +5437,68 @@
   }
 }
 
+.registration-content h1 {
+  font-size: 25px;
+}
+.registration-form {
+  gap: 11px;
+  margin-top: 19px;
+}
+.password-hint {
+  display: flex;
+  gap: 11px;
+  margin-top: -5px;
+}
+.password-hint span {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #aaa7b5;
+  font-size: 7px;
+}
+.password-hint span svg {
+  color: #c1bdca;
+}
+.password-hint span.complete {
+  color: #648e70;
+}
+.password-hint span.complete svg {
+  color: #6da67d;
+}
+.terms-checkbox {
+  align-items: flex-start;
+  line-height: 1.5;
+}
+.terms-checkbox input {
+  margin-top: 1px;
+}
+.terms-checkbox a {
+  color: #6c58ba;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.auth-submit:disabled {
+  border-color: #b7acdf;
+  background: #b9addf;
+  cursor: not-allowed;
+}
+.registration-content .auth-switch {
+  margin-top: 16px;
+}
+
+@media (max-width: 560px) {
+  .registration-content h1 {
+    font-size: 23px;
+  }
+  .registration-form {
+    gap: 9px;
+    margin-top: 15px;
+  }
+  .registration-content .auth-switch {
+    margin-top: 12px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
