@@ -6,6 +6,7 @@ import BookNotes from './pages/BookNotes.jsx'
 import GroupDiscussion from './pages/GroupDiscussion.jsx'
 import AddBook from './pages/AddBook.jsx'
 import ReadingClubs from './pages/ReadingClubs.jsx'
+import ReadingProgress from './pages/ReadingProgress.jsx'
 import './App.css'
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
           <Route path="/discussion" element={<GroupDiscussion />} />
           <Route path="/books/new" element={<AddBook />} />
           <Route path="/clubs" element={<ReadingClubs />} />
+          <Route path="/progress" element={<ReadingProgress />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
