@@ -12,12 +12,14 @@ import Notifications from './pages/Notifications.jsx'
 import WeeklyReport from './pages/WeeklyReport.jsx'
 import ProfileSettings from './pages/ProfileSettings.jsx'
 import UploadProfilePicture from './pages/UploadProfilePicture.jsx'
+import LoginPage from './pages/LoginPage.jsx'
 import './App.css'
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
+        <Route path="/login" element={<LoginPage />} />
         <Route element={<AppLayout />}>
           <Route index element={<Dashboard />} />
           <Route path="/books" element={<Bookshelf />} />
